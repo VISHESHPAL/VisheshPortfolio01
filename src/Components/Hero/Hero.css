@@ -1,0 +1,134 @@
+.hero{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 35px;
+}
+.hero img{
+    margin-top: 150px;
+    height: 250px;
+    width: 250px;
+    border-radius: 100%;
+}
+.hero h1{
+     text-align: center;
+     width: 70%;
+     font-weight: 600;
+     font-size: 90px;
+}
+.hero h1 span{
+    background: linear-gradient(270deg, #DF8908 10% , #B415FF 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.hero p{
+    width: 50%;
+    text-align: center;
+    font-size: 24px;
+    line-height: 40px;
+}
+.hero-action{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+.hero-connect{
+    padding: 25px 45px;
+    border-radius: 50px;
+    background: linear-gradient(264deg, #df8908 -5.09% , #B415FF 106.28%);
+    cursor: pointer;
+
+}
+.hero-resume {
+     padding: 25px 75px ;
+     border-radius: 50px;
+     border: 2px solid #fff;
+     cursor: pointer;
+}
+.hero-connect:hover{
+    border: 2px solid white;
+
+}
+.hero-resume:hover{
+    border-color: #B415FF;
+    cursor: pointer;
+}
+
+@media(max-width:768px){
+    .hero img{
+        margin-top: 120px;
+        width: 260px;
+    }
+    .hero h1{
+        margin-top: 50px;
+        width: 90%;
+        font-size: 50px;
+    }
+    .hero p{
+        width: 60%;
+        font-size: 18px;
+        line-height: 32px;
+        margin: 10px 0px;
+    }
+    .hero-action{
+        gap: 16px;
+        font-size: 18px;
+        font-weight: 500;
+        margin-bottom: 50px;
+    }
+    .hero-connect{
+        padding: 20px 30px;
+        border-radius: 40px;
+
+    }
+    .hero-resume{
+        padding: 20px 50px;
+        border-radius: 40px;
+    }
+}
+@media (max-width: 500px) {
+    .hero img {
+        margin-top: 80px; /* Adjust top margin for smaller screens */
+        width: 180px; /* Scale down the image size */
+    }
+
+    .hero h1 {
+        margin-top: 30px; /* Reduce top margin */
+        width: 100%; /* Ensure the heading spans the full width */
+        font-size: 32px; /* Decrease font size for better readability */
+        text-align: center; /* Center-align the heading */
+    }
+
+    .hero p {
+        width: 90%; /* Allow more width for paragraph text */
+        font-size: 14px; /* Reduce font size */
+        line-height: 24px; /* Adjust line height for better spacing */
+        margin: 10px auto; /* Center paragraphs with auto margins */
+        text-align: justify; /* Make text alignment cleaner */
+    }
+
+    .hero-action {
+        gap: 12px; /* Reduce gap between buttons */
+        font-size: 14px; /* Adjust font size for buttons */
+        font-weight: 500;
+        margin-bottom: 40px; /* Reduce bottom margin */
+        flex-wrap: wrap; /* Allow buttons to wrap if needed */
+        justify-content: center; /* Center-align the actions */
+    }
+
+    .hero-connect {
+        padding: 15px 20px; /* Decrease padding */
+        border-radius: 30px; /* Adjust border radius */
+        font-size: 14px; /* Reduce text size */
+    }
+
+    .hero-resume {
+        padding: 15px 30px; /* Adjust padding for smaller screens */
+        border-radius: 30px; /* Adjust border radius */
+        font-size: 14px; /* Reduce text size */
+    }
+}
